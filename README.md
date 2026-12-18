@@ -2,39 +2,28 @@
 Kryzys 2025 to seria wirtualnych gier planszowych zrealizowanych w silniku Vassal, opartych na systemie World War 3 (WW3) wydawnictwa Taktyka i Strategia.
 Gry i instrukcje do systemu można zakupić m.in. tutaj:
 
-* 👉 System WW3 Taktyka i Strategia https://taktykaistrategia.pl/kategoria-produktu/nasze-gry/?filter_system=ww3&query_type_system=or
+* 👉 System WW3 Taktyka i Strategia https://taktykaistrategia.pl/kategoria-produktu/nasze-gry/?filter_system=b-xxi&query_type_system=or
 * 👉 Sklep Taktyka i Strategia https://taktykaistrategiasklep.pl/
 
 
-## Uwaga
-<span style="color:red"> 
-Scenariusze nie przedstawiają żadnej oceny wydarzeń politycznych w Polsce i w Europie. Ta hipotetyczna sytuacja jest wymyślona w celach zabawy i refleksji nad sposobem i procesem prowadzenia działań zbrojnych na terenie Polski, z uwzględnieniem ludności cywilnej oraz infrastruktury krytycznej dla Polski.
-</span>
-
 ## Opis konfliktu
 
-Seria opowiada o hipotetycznej wojnie domowej w Polsce. Na skutek pogarszającej się sytuacji międzynarodowej kraj znalazł się w stanie głębokiego politycznego kryzysu, a wrogie sobie siły rozdzierają państwo od środka. W tych czasach niepewności, powstaje kilka zmilitaryzowanych bloków, które dążąc do realizacji swoich politycznych planów, wpadają w spiralę konfliktu.
+Seria opowiada o hipotetycznej wojnie w Republice Czarnorusi (Chernarus). Po zamachu stanu, władzę w poprzednio demokratycznym państwie przejmują prorosyjskie bojówki, a w kraju zaroiło sie od tzw "zielonych ludzików" z sąsiadujacej Federacji Rosyjskiej.
 
-W konflikcie biorą udział cztery frakcje:
-
-* 🟦 Lojalne wobec rządu siły **Sojuszu Europejskiego**, dążące do przyłączenia Polski do Federacji Europejskiej.
-* 🟥 Narodowi buntownicy z **Armii Wolności**, którzy dążą do zachowania maksymalnej suwerenności Polski.
-* 🟩 Państwowcy z **Polskiej Ligi Samoobrony**, opierający się na sojuszu z Ameryką, próbujący opanować sytuację w kraju.
-* 🟨 Separatystyczna **Autonomia Śląska** dążąca do uniezależnienia się Śląska od Polski.
+Amerykanie wietrząc problemy z dostawami bogatej w ropę i gaz Czarnorusi wysyłają grupę lotniskowców do tego regionu. Rozpoczyna się konflikt o Czarnoruś.
 
 ## 🔧 Jak uruchamiać
 
 Do gry niezbędna jest aplikacja Vassal. Jest to darmowy silnik do uruchamiania wirtualnych gier planszowych. Można ją pobrać tutaj: https://vassalengine.org/download.html
 
-* Pobierz i uruchom moduł **Kryzys 2025.vmod**. Jest to podstawowa wersja gry, nie zawiera scenariuszy.
-* W folderze ze scenariuszami pobierz odpowiedni plik **Rozszerzenie - xxx.vmdx** i zainstaluj go jako dodatek do modułu **Kryzys 2025** w Vassal.
+* Pobierz i uruchom moduł **Chernarus B-21.vmod**. Jest to podstawowa wersja gry, ale zawiera jeden scenariusz - Flight over Kamenka.
 
 ## 📁 Struktura repozytorium
 
 ``` yaml
 Kryzys-2025/
 │
-├── Kryzys 2025.vmod         # Podstawowy moduł Vassal – bez scenariuszy
+├── Chernarus B-21.vmod      # Podstawowy moduł Vassal – z jednym scenariuszem.
 ├── resources/               # Wspólne zasoby: ikonki, dźwięki, itp.
 └── scenarios/               # Katalogi scenariuszy:
   └── [nazwa_scenariusza]/
@@ -50,7 +39,7 @@ Kryzys-2025/
 
 ---
 
-### 1️⃣ Incydent Tarnowski
+### 1️⃣ Lot nad Kamienka Tarnowski
 <img src="scenarios/tarnovian_incident/graphics/screenshots/screen.png" width="400" height="240">
 
 Regularne wojsko Sojuszu Europejskiego próbuje spacyfikować buntujące się bojówki Armii Wolności z Tarnowa.
